@@ -22,19 +22,6 @@
   <img src="img/easy_pivot_workbench_demo_5.jpg">
 </p>
 
-### Disappointment in the Unlicense
-I initially supported the Unlicense, but the people behind that effort make it
-incredibly difficult to help get my Easy Pivot project out into the open for others
-to see. They want you to create a Git pull request and jump through hoops to simply
-have a chance at getting them to publicize your Unlicense software project.
-
-I'm not going to spend half an hour to do something that I could do in less than
-FIVE MINUTES by simply sending an email to the appropriate Unlicense email address.
-
-But there is NO email address anywhere for the Unlicense effort. So I think I'm
-just going to fork the Unlicense and ask others to join me. Then I can publically
-advertise my group of Unlicense heretics.
-
 ### If you would like to donate to the Easy Pivot Workbench project, you can donate here:
 
 https://github.com/pivot-my-stuff
