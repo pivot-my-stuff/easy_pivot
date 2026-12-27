@@ -1,3 +1,5 @@
+2026-12-27: Nothing has changed. Except the license. TLDR; it's still free.
+
 2026-08-11: The CHANGELOG.txt file is being updated once again. :)
 
               * Added connection diagnostics.
