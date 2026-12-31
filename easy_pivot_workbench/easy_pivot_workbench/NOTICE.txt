@@ -1,4 +1,4 @@
-Easy Pivot is released under The Unlicense.
+Easy Pivot is released under The Unnecessary License.
 
 Easy Pivot Workbench includes W3.CSS.
 
