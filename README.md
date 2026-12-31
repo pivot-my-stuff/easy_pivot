@@ -119,6 +119,30 @@ Authentication testing has also gone surprisingly well:
 - Oracle — username/password (Windows authentication is possible if PHP supports it in the future.)
 - MySQL — username/password (Windows authentication is possible when using the Enterprise version.)
 
+## Contributions Welcome!
+
+Easy Pivot is an open-source project, and contributions are welcome.
+
+If you've identified a problem, found an opportunity to improve performance, or have an idea for additional functionality, I encourage you to participate.
+
+You are welcome to:
+
+- Report bugs and unexpected behavior.
+- Suggest improvements or new features.
+- Submit corrections and enhancements.
+- Improve documentation and examples.
+- Fork the repository and experiment with your own modifications.
+
+**Submitting Changes**
+
+If you would like to contribute code, please fork the repository, make your changes in your own copy, and submit a Pull Request for review.
+
+All proposed changes will be reviewed before being incorporated into the original project. Submitting a Pull Request does not guarantee acceptance, but constructive contributions are always appreciated.
+
+I welcome the opportunity to have others help identify problems, improve the project, and make Easy Pivot more useful to the broader development community.
+
+Thank you for helping make open-source software better!
+
 ## Where We Are Going Next
 
 We're now moving from **"Does it work?"** toward **"Can somebody actually use this comfortably?"**
